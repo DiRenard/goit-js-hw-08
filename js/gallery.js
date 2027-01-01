@@ -85,12 +85,12 @@ const markup = images
 gallery.insertAdjacentHTML("beforeend", markup);
 
 gallery.addEventListener("click", (event) => {
-  event.preventDefault();
-
   const clickedImage = event.target;
   if (!clickedImage.classList.contains("gallery-image")) {
     return;
   }
+
+  event.preventDefault();
 
   const largeImageURL = clickedImage.getAttribute("data-source");
   const imageAlt = clickedImage.alt;
